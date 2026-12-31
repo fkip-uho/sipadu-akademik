@@ -1,4 +1,3 @@
-/* Isi dengan alamat Web App Google Apps Script yang berakhiran /exec. */
 window.SIPADU_CONFIG = {
-  apiUrl: ''
+  apiUrl: 'https://script.google.com/macros/s/AKfycbz2zBO1HgSG28B4NUqhI8uLbQWp53LflADqPpbGSPe2Ud474GcbfyxNBhP6QekHWf2P/exec'
 };
